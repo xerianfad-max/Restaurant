@@ -8,7 +8,7 @@ const menuItem= menuStore.selectedMenuItem
     <v-container fluid class="d-flex fill-height">
         <v-row>
             <v-col md="6">
-                <v-card class="pa-6 rounded-lg" justify="center">
+                <v-card class="pa-6 rounded-lg" justify="center" color="green-lighten-1">
                     <v-img :src="menuItem.image" cover height="500"></v-img>
                 </v-card>
             </v-col>
