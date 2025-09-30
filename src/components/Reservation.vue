@@ -38,12 +38,11 @@ function makeReservation(){
 </script>
 
 <template>
-    <h1>Reservation</h1>
-
+    
 <v-container fluid class="d-flex fill-height" align="center">
     <v-row>
         <v-col>
-            <v-card max-width="800" class="pa-6 rounded-lg" justify="center">
+            <v-card max-width="800" class="pa-6 rounded-lg" justify="center" color="light-green-darken-1">
                 <v-row>
                         <p class="text-h5">Make a reservation</p>
                     </v-row>
