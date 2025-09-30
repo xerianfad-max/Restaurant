@@ -1,6 +1,7 @@
 <script setup>
 import{ref} from 'vue'
 import {useRouter} from "vue-router";
+const router =useRouter()
 
 const showPassword = ref(false)
 
@@ -9,13 +10,7 @@ const email =ref(null)
 const password =ref(null)
 
 function login(){
-    const loginData = {
-        'name':name.value,
-        'email':email.value,
-        'phone':phone.value,
-        'deliveryaddress':deliveryaddress.value,
-        'password':password.value,
-    }
+    
     try{
         //get user data
         let user = JSON.parse(localStorage.getItem( "signUpData"));
@@ -62,7 +57,7 @@ function login(){
                         <router-link to="/signup">Sign Up</router-link>
                     </v-card-text>
                     <v-card-actions>
-                        <v-btn color="black" variant="elevated" @click="login()">Login</v-btn>
+                        <v-btn color="black" variant="elevated" @click="login(home)">Login</v-btn>
                     </v-card-actions>
                 </v-card>
             </v-col>
