@@ -11,6 +11,7 @@ import Login from '@/components/Login.vue'
 import UserProfile from '@/components/UserProfile.vue'
 import Home from '@/components/Home.vue'
 import Orders from '@/components/Orders.vue'
+import Admin from '@/components/admin.vue'
 
 
 const router = createRouter({
@@ -60,6 +61,11 @@ const router = createRouter({
       name: `userprofile`,
       path: `/userprofile`,
       component: UserProfile
+    },
+    {
+      name: `admin`,
+      path: `/admin`,
+      component: Admin
     }
   ],
 })
